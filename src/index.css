@@ -1,0 +1,9 @@
+@import "tailwindcss";
+*{
+  color: #1e40af;
+}
+
+p{
+  font-size: 14px;
+  color: #4a5565;
+}
