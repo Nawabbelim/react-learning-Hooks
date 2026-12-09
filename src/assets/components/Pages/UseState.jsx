@@ -72,7 +72,7 @@ export default function UseState() {
         </ul>
       </ul>
 
-      <h3 className="font-bold text-sm mt-4 ml-2">Now Example :</h3>
+      <h3 className="font-bold text-sm mt-4 ml-2">Example 2:</h3>
       <p className=" hover:text-2xl! ml-4">
         with useState Hook for opening and closing a model in btn click.
       </p>

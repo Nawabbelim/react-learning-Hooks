@@ -52,7 +52,7 @@ export default function Form({ data, close }) {
               Phone Number:
             </label>
             <input
-              type="number"
+              type="tel"
               name="Number"
               id="number"
               placeholder="+123456789"
