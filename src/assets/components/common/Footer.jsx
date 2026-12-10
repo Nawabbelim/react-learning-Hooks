@@ -38,7 +38,7 @@ export default function Footer() {
         </ul>
       </div>
       <div>
-        <p className="text-2xl">© 2026 Nawab Belim | All Rights Reserved</p>
+        <p className="md:text-2xl text-sm">© 2026 Nawab Belim | All Rights Reserved</p>
       </div>
     </div>
   );

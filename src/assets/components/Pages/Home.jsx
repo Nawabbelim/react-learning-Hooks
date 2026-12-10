@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="bg-blue-300 ">
       <Header />
-      <div className="md:min-h-[75vh] min-h-[68vh] ">
+      <div className="md:min-h-[73vh] min-h-[68vh] ">
         <div className=" bg-blue-300 text-center md:text-2xl text-lg text-blue-900! underline underline-offset-4">
           Lets understand Hooks.
         </div>
@@ -14,8 +14,8 @@ export default function Home() {
           components to use React features.
         </p>
 
-        <div className=" grid grid-cols-3 gap- m-10 place-items-center ">
-          <Card data="useState" />
+        <div className=" p-1 grid grid-cols-3 gap-10 m-10 place-items-center ">
+          <Card data="useState"  />
           <Card data="useEffect" />
           <Card data="useContext" />
           <Card data="useRef" />
@@ -31,7 +31,7 @@ export default function Home() {
 function Card({ data }) {
   return (
     <div>
-      <div className="bg-blue-800! w-40 h-20 rotate-180 rounded-2xl hover:rotate-0 hover: transition-transform duration-300 text-white! text-center p-2 text-xl underline underline-offset-4 decoration-dotted decoration-blue-300">
+      <div className="bg-blue-800! md:w-40 w-25 h-20 md:rotate-180 rounded-2xl md:hover:rotate-0 hover: transition-transform duration-300 text-white! text-center p-2 md:text-xl text-base underline underline-offset-4 decoration-dotted decoration-blue-300">
         {data}
       </div>
     </div>
