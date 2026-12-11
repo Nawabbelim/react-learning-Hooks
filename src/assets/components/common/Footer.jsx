@@ -21,7 +21,12 @@ export default function Footer() {
  underline underline-offset-2"
         >
           <li>
-            <NavLink>FAQ</NavLink>
+            <NavLink
+              to="/faq"
+              className="nav-Link font-extrabold text-blue-700!"
+            >
+              FAQ
+            </NavLink>
           </li>
           <li>
             <NavLink>Service</NavLink>
@@ -38,7 +43,9 @@ export default function Footer() {
         </ul>
       </div>
       <div>
-        <p className="md:text-2xl text-sm">© 2026 Nawab Belim | All Rights Reserved</p>
+        <p className="md:text-2xl text-sm">
+          © 2026 Nawab Belim | All Rights Reserved
+        </p>
       </div>
     </div>
   );
