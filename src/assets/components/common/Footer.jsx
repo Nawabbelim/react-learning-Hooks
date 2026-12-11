@@ -7,7 +7,7 @@ import { NavLink } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <div className="md:h-[15vh] h-[20vh] w-screen  pt-1 px-5 md:py-1 flex flex-col gap-1 justify-center items-center border-2 border-gray-400">
+    <div className=" md:h-[15vh] h-[20vh] w-full  pt-1 px-5 md:py-1 flex flex-col gap-1 justify-center items-center border-2 border-gray-400">
       <div className=" flex flex-rows cursor-pointer gap-2 ">
         <TiSocialFacebookCircular className="size-7" />
         <TiSocialGooglePlusCircular className="size-7" />

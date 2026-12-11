@@ -35,9 +35,14 @@ export default function Header() {
         <ul
           className={` bg-blue-400 ${show ? "grid" : "hidden"} md:static absolute right-1 top-full md:border-none border-2 z-50 md:flex justify-center items-center rounded-2xl p-3 gap-8 text-2xl`}
         >
-          <li className=" hover:text-2xl!  bg-blue-400! ">
+          <li className="  bg-blue-400! ">
             <NavLink to="/" className=" nav-Link bg-blue-400!">
               Home
+            </NavLink>
+          </li>
+          <li className="  bg-blue-400! ">
+            <NavLink to="/product" className=" nav-Link bg-blue-400!">
+              Product
             </NavLink>
           </li>
           <li className="hover:text-2xl! bg-blue-400!">
@@ -53,7 +58,7 @@ export default function Header() {
           <li>
             <button
               onClick={openenq}
-              className="bg-yellow-300! p-1 rounded-lg hover:border-3 hover:border-amber-500 hover:shadow hover:shadow-white "
+              className="bg-yellow-300! p-1 rounded-lg hover:border-3 hover:border-amber-500 hover:shadow shadow-pink-900 sha "
             >
               Enquery
             </button>

@@ -10,7 +10,7 @@ export default function UseState() {
   };
 
   return (
-    <div className=" bg-blue-300">
+    <div className=" bg-blue-300 w-full">
       <div>
         <Header />
       </div>
@@ -24,7 +24,7 @@ export default function UseState() {
             changes. Its heart of react.
           </p>
 
-          <div className="bg-blue-100 text-blue-900! border-2 border-blue-400 p-1 m-2 text-center">
+          <div className="bg-blue-100 text-blue-900! border-2 border-blue-400 p-1 m-2 text-center wrap-break-words">
             <h2 className="font-bold text-lg  ">
               Syntex: let [state, setState] = useState(initialValue);
             </h2>
