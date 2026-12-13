@@ -1,13 +1,13 @@
 import { FaCircleInfo } from "react-icons/fa6";
 import { FaPhoneAlt } from "react-icons/fa";
 import { FaLocationDot } from "react-icons/fa6";
-import Header from "../common/Header";
+
 
 export default function Contact() {
   return (
     <div className="bg-white min-h-dvh">
       <div className="h-[80dvh] ">
-        <Header />
+        
         <div className="flex flex-col justify-center items-center">
           <h1 className="text-3xl font-bold mt-2">Contact Us</h1>
           <p className="mt-1 font-medium">
@@ -26,7 +26,7 @@ export default function Contact() {
                   name="name"
                   id="name"
                   placeholder="Lucifer_bible"
-                  className="ml-5 p-1 pl-2 rounded-2xl m-1 bg-gray-300 placeholder:italic border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600"
+                  className="ml-5 p-1 pl-2 rounded-2xl m-1 bg-gray-300 placeholder:italic border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600 placeholder:select-none"
                 />
               </div>
               <div className="flex flex-col">
@@ -38,7 +38,7 @@ export default function Contact() {
                   name="email"
                   id="email"
                   placeholder="luci.123@gmail.com"
-                  className="ml-5  p-1 pl-2 rounded-2xl m-1 bg-gray-300 placeholder:italic border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600 "
+                  className="ml-5  p-1 pl-2 rounded-2xl m-1 bg-gray-300 placeholder:italic border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600 placeholder:select-none"
                 />
               </div>
             </div>
@@ -47,11 +47,11 @@ export default function Contact() {
                 name="query"
                 id="query"
                 placeholder="write something about your query..."
-                className="resize-none w-[80%] h-20 mx-auto placeholder:text-sm text-sm rounded-lg p-1 mt-2 border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600"
+                className="resize-none w-[80%] h-20 mx-auto placeholder:text-sm text-sm rounded-lg p-1 mt-2 border-2 border-blue-300 hover:border-2 hover:border-blue-500 active:translate-y-0.75 active:border-3 active:border-blue-600 placeholder:select-none"
               ></textarea>
             </div>
 
-            <button type="submit" className="bg-blue-300 rounded-2xl mt-5 p-1">
+            <button type="submit" className="bg-blue-300 rounded-2xl mt-5 p-1 select-none">
               Submit
             </button>
           </form>

@@ -1,10 +1,7 @@
-import Footer from "../common/Footer.jsx";
-import Header from "../common/Header.jsx";
-
 export default function Home() {
   return (
     <div className="bg-blue-300 ">
-      <Header />
+     
       <div className="md:min-h-[73vh] min-h-[68vh] ">
         <div className=" bg-blue-300 text-center md:text-2xl text-lg text-blue-900! underline underline-offset-4">
           Lets understand Hooks.
@@ -23,7 +20,7 @@ export default function Home() {
           <Card data="useCallback" />
         </div>
       </div>
-      <Footer />
+      
     </div>
   );
 }

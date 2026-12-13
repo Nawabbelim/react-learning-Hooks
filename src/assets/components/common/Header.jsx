@@ -41,6 +41,12 @@ export default function Header() {
             </NavLink>
           </li>
           <li className="  bg-blue-400! ">
+            <NavLink to="/login" className=" nav-Link bg-blue-400!">
+              Login
+            </NavLink>
+          </li>
+          
+          <li className="  bg-blue-400! ">
             <NavLink to="/product" className=" nav-Link bg-blue-400!">
               Product
             </NavLink>

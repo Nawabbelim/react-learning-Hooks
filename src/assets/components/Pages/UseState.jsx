@@ -1,6 +1,4 @@
 import { useState } from "react";
-import Header from "../common/Header.jsx";
-import Footer from "../common/Footer.jsx";
 
 export default function UseState() {
   let fakecount = 1;
@@ -11,9 +9,7 @@ export default function UseState() {
 
   return (
     <div className=" bg-blue-300 w-full">
-      <div>
-        <Header />
-      </div>
+     
       <div className="mb-5">
         <ul className=" ml-2 text-left text-xl  mt-5 list-decimal list-inside ">
           <li className="font-bold text-lg">useState():</li>
@@ -85,9 +81,7 @@ export default function UseState() {
         <h3 className="font-bold text-sm mt-4 ml-2">Example 3:</h3>
         <p className=" hover:text-2xl! ml-4">we made a FAQ which opens and close with click using useState also made it dynamic import from a array file and update each dynamacally using props. <br /> Check it with using footer link <strong>"FAQ"</strong></p>
       </div>
-      <div>
-        <Footer />
-      </div>
+      
     </div>
   );
 }
