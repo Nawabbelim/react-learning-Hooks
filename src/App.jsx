@@ -6,6 +6,8 @@ import Contact from "./assets/components/Pages/Contact.jsx";
 import Products from "./assets/components/Pages/Products.jsx";
 import Login from "./assets/components/Pages/login.jsx";
 import RootLayout from "./assets/components/Pages/RootLayout.jsx";
+import Errorpage from "./assets/components/Pages/Errorpage.jsx";
+import ProductsDetail from "./assets/components/Pages/ProductsDetail.jsx";
 export default function App() {
   return (
     <Routes>
@@ -15,6 +17,8 @@ export default function App() {
         <Route path="/faq" element={<FAQ />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/product" element={<Products />} />
+        <Route path="*" element={<Errorpage />} />
+        <Route path="/item/:id" element={<ProductsDetail />} />
       </Route>
       <Route path="/login" element={<Login />} />
     </Routes>
