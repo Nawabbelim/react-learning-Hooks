@@ -18,7 +18,7 @@ export default function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/product" element={<Products />} />
         <Route path="*" element={<Errorpage />} />
-        <Route path="/item/:id" element={<ProductsDetail />} />
+        <Route path="/product/:id" element={<ProductsDetail />} />
       </Route>
       <Route path="/login" element={<Login />} />
     </Routes>
